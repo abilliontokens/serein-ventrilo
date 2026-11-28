@@ -96,7 +96,7 @@ and leaves storage unchanged; the next change overwrites it with a valid value.
 
 ## Build and install
 
-The SDK dependency in `Cargo.toml` is pinned to Serein commit `948cca88`, the
+The SDK dependency in `Cargo.toml` is pinned to Serein commit `dcc255dd`, the
 preview revision with native row actions, plugin-chosen controls (including the
 Friends control that opens the client's Friends page), window size and the hidden
 back/forward arrows.

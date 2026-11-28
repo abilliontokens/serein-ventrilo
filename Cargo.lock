@@ -223,7 +223,7 @@ dependencies = [
 [[package]]
 name = "serein-extension-sdk"
 version = "0.1.0"
-source = "git+https://github.com/abilliontokens/Serein?rev=948cca88382b89b7ef01802537a30072d1f70ddc#948cca88382b89b7ef01802537a30072d1f70ddc"
+source = "git+https://github.com/abilliontokens/Serein?rev=dcc255ddc9e5c3caa327bbf7275e049b44e79ed6#dcc255ddc9e5c3caa327bbf7275e049b44e79ed6"
 dependencies = [
  "serde",
  "serde_json",
