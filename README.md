@@ -1,7 +1,7 @@
 # Ventrilo Mode for Serein
 
 > **Preview SDK, not yet released.** This plugin needs a Serein build with the
-> `interface_ui` capability from [Serein PR #1042](https://github.com/ViceVerse-cz/Serein/pull/1042).
+> `interface_ui` capability from [Serein PR #1042](https://github.com/ViceVerse-cz/Serein/pull/1042) and [PR #1207](https://github.com/ViceVerse-cz/Serein/pull/1207).
 > Released clients do not have it yet.
 
 A [Serein](https://github.com/ViceVerse-cz/Serein) extension that replaces the
@@ -9,7 +9,7 @@ navigation, conversation and member panes with a slim, Ventrilo-style tree: the
 picked server's categories, text and voice channels and the people in each voice
 channel. While the layout shows, it asks for a slim 340 × 640 window. Your servers
 appear as small icons at the left of the bottom control row, next to the client's
-own add-a-server button, and the plugin places the disconnect, mute, deafen and
+own add-a-server button, and the plugin places the disconnect, mute, deafen, friends and
 settings controls at the right of that row. One native window can show beside the
 tree: the call stage or one text channel's chat. The plugin draws nothing itself.
 It restates a declarative interface on every result, and Serein renders it
@@ -59,8 +59,11 @@ It doubles as a reference for building on `interface_ui`.
   and labels the row with the channel's real name. The plugin shows the call
   window beside the tree. Double-clicking the channel you are already in closes
   the call window (or brings it back); the call itself stays connected.
-- **Bottom row controls**: disconnect (only during a call), mute, deafen and
-  settings, left to right.
+- **Bottom row controls**: disconnect (only during a call), mute, deafen, friends
+  and settings, left to right. The friends button swaps the plugin's window for
+  Serein's own Friends page, full width, where you can open a direct message with
+  anyone; the message then shows in the same window, and the button again returns
+  to the tree.
 - **Window size**: while the layout shows, Serein resizes the window to a slim
   340 × 640 (centered, clamped to the monitor) and restores the previous size
   when the layout ends.
@@ -93,8 +96,10 @@ and leaves storage unchanged; the next change overwrites it with a valid value.
 
 ## Build and install
 
-The SDK dependency in `Cargo.toml` is pinned to Serein commit `0434bc7c`, the
-preview revision with native row actions, plugin-chosen controls and window size.
+The SDK dependency in `Cargo.toml` is pinned to Serein commit `948cca88`, the
+preview revision with native row actions, plugin-chosen controls (including the
+Friends control that opens the client's Friends page), window size and the hidden
+back/forward arrows.
 
 ```sh
 rustup target add wasm32-unknown-unknown

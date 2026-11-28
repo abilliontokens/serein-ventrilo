@@ -23,10 +23,11 @@ const WINDOW_SIZE: InterfaceSize = InterfaceSize {
 	height: 640,
 };
 /// The native buttons at the right of the bottom control row, left to right.
-const CONTROLS: [InterfaceControl; 4] = [
+const CONTROLS: [InterfaceControl; 5] = [
 	InterfaceControl::Disconnect,
 	InterfaceControl::Mute,
 	InterfaceControl::Deafen,
+	InterfaceControl::Friends,
 	InterfaceControl::Settings,
 ];
 
