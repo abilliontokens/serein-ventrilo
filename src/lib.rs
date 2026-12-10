@@ -23,11 +23,12 @@ const WINDOW_SIZE: InterfaceSize = InterfaceSize {
 	height: 640,
 };
 /// The native buttons at the right of the bottom control row, left to right.
-const CONTROLS: [InterfaceControl; 5] = [
+const CONTROLS: [InterfaceControl; 6] = [
 	InterfaceControl::Disconnect,
 	InterfaceControl::Mute,
 	InterfaceControl::Deafen,
 	InterfaceControl::Friends,
+	InterfaceControl::Messages,
 	InterfaceControl::Settings,
 ];
 
@@ -543,6 +544,7 @@ mod tests {
 			server_muted: false,
 			server_deafened: false,
 			speaking: false,
+			avatar: None,
 		}
 	}
 

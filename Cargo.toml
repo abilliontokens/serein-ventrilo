@@ -1,6 +1,6 @@
 [package]
 name = "ventrilo"
-version = "1.4.0"
+version = "1.5.0"
 edition = "2024"
 license = "MIT OR Apache-2.0"
 repository = "https://github.com/abilliontokens/serein-ventrilo"
@@ -10,9 +10,9 @@ publish = false
 crate-type = ["cdylib"]
 
 [dependencies]
-# Local Serein checkout for the SDK's native row actions, window size and controls;
-# re-pinned to a Serein revision once those land.
-serein-extension-sdk = { git = "https://github.com/abilliontokens/Serein", rev = "dcc255ddc9e5c3caa327bbf7275e049b44e79ed6" }
+# Pinned to the Serein preview branch head carrying the interface_ui controls
+# (native row actions, window size, Friends and Messages controls).
+serein-extension-sdk = { git = "https://github.com/abilliontokens/Serein", rev = "a134d39afdbf43fee71b4cd90086f90e259b2721" }
 
 [profile.release]
 opt-level = "s"

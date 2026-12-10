@@ -9,10 +9,10 @@ navigation, conversation and member panes with a slim, Ventrilo-style tree: the
 picked server's categories, text and voice channels and the people in each voice
 channel. While the layout shows, it asks for a slim 340 × 640 window. Your servers
 appear as small icons at the left of the bottom control row, next to the client's
-own add-a-server button, and the plugin places the disconnect, mute, deafen, friends and
-settings controls at the right of that row. One native window can show beside the
-tree: the call stage or one text channel's chat. The plugin draws nothing itself.
-It restates a declarative interface on every result, and Serein renders it
+own add-a-server button, and the plugin places the disconnect, mute, deafen, friends,
+messages and settings controls at the right of that row. One native window can show
+beside the tree: the call stage or one text channel's chat. The plugin draws nothing
+itself. It restates a declarative interface on every result, and Serein renders it
 generically.
 
 It doubles as a reference for building on `interface_ui`.
@@ -59,11 +59,13 @@ It doubles as a reference for building on `interface_ui`.
   and labels the row with the channel's real name. The plugin shows the call
   window beside the tree. Double-clicking the channel you are already in closes
   the call window (or brings it back); the call itself stays connected.
-- **Bottom row controls**: disconnect (only during a call), mute, deafen, friends
-  and settings, left to right. The friends button swaps the plugin's window for
-  Serein's own Friends page, full width, where you can open a direct message with
-  anyone; the message then shows in the same window, and the button again returns
-  to the tree.
+- **Bottom row controls**: disconnect (only during a call), mute, deafen, friends,
+  messages and settings, left to right. The friends button swaps the plugin's window
+  for Serein's own Friends page, full width, where you can open a direct message with
+  anyone; the message then shows in the same window, and the button again returns to
+  the tree. The messages button swaps the tree for Serein's own direct-message list
+  (friends and group conversations), where picking one opens it in the same window;
+  clicking messages again returns to the list, and once more to the tree.
 - **Window size**: while the layout shows, Serein resizes the window to a slim
   340 × 640 (centered, clamped to the monitor) and restores the previous size
   when the layout ends.
@@ -96,10 +98,11 @@ and leaves storage unchanged; the next change overwrites it with a valid value.
 
 ## Build and install
 
-The SDK dependency in `Cargo.toml` is pinned to Serein commit `dcc255dd`, the
+The SDK dependency in `Cargo.toml` is pinned to Serein commit `a134d39a`, the
 preview revision with native row actions, plugin-chosen controls (including the
-Friends control that opens the client's Friends page), window size and the hidden
-back/forward arrows.
+Friends control that opens the client's Friends page and the Messages control
+that opens its direct-message list), window size and the hidden back/forward
+arrows.
 
 ```sh
 rustup target add wasm32-unknown-unknown
